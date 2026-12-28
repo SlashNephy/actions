@@ -175,7 +175,7 @@ jobs:
               "digest": "${{ steps.build-push-action.outputs.digest }}",
               "github": ${{ toJSON(github) }}
             }
-      - uses: crazy-max/ghaction-container-scan@v4.1.0
+      - uses: crazy-max/ghaction-container-scan@v4.2.0
         id: scan
         if: inputs.scan-image
         # 頻繁に Too Many Requests が発生するので失敗しても無視する
